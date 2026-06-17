@@ -1,0 +1,6 @@
+MCQ,Choices,Correct
+Who first used the term 'machine learning' and in what year?,a: Donald Hebb in 1949 | b: Arthur Samuel in 1959 | c: Tom M. Mitchell in 1981 | d: Ian Goodfellow in 2014,b
+Which individual introduced a theoretical neural structure in 1949 that influenced how many machine learning algorithms work?,a: Arthur Samuel | b: Donald Hebb | c: Walter Pitts | d: Nils Nilsson,b
+What was a notable characteristic of the 'Cybertron' learning machine developed by Raytheon in the early 1960s?,a: It used generative adversarial networks. | b: It was repetitively trained by a human operator and had a 'goof' button. | c: It was the first program to calculate winning chances in checkers. | d: It learned to recognize 40 characters from a computer terminal.,b
+"According to Tom M. Mitchell's widely quoted definition, when is a computer program said to 'learn'?",a: When it can convincingly imitate a human in its responses. | b: When its performance at tasks improves with experience. | c: When it introduces a theoretical neural structure. | d: When it can produce realistic synthetic data.,b
+What significant machine learning achievement involving Go occurred in 2016?,a: The term 'machine learning' was coined. | b: Generative adversarial networks (GANs) were introduced. | c: AlphaGo won against top human players in Go. | d: The 'Cybertron' machine was developed.,c
