@@ -14,21 +14,25 @@ from langchain_core.runnables import RunnableLambda
 
 load_dotenv()
 
-key = (
-    st.secrets.get("GOOGLE_API_KEY")
-    or os.getenv("GOOGLE_API_KEY")
-)
+try:
+    key = st.secrets["GOOGLE_API_KEY"]
+
+except Exception:
+    key = os.getenv("GOOGLE_API_KEY")
+
 
 if not key:
     raise ValueError(
         "GOOGLE_API_KEY missing"
     )
 
+
 llm = ChatGoogleGenerativeAI(
     model="gemini-2.5-flash",
     temperature=0.3,
     google_api_key=key
 )
+
 
 TEMPLATE="""
 Text:{text}
