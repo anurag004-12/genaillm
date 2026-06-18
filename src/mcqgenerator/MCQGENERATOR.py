@@ -2,6 +2,7 @@ import os
 import json
 import pandas as pd
 import traceback
+import streamlit as st
 from dotenv import load_dotenv
 from src.mcqgenerator.utils import read_file,get_table_data
 from src.mcqgenerator.logger import logging
@@ -13,7 +14,15 @@ from langchain_core.runnables import RunnableLambda
 
 load_dotenv()
 
-key=os.getenv("GOOGLE_API_KEY")
+key = (
+    st.secrets.get("GOOGLE_API_KEY")
+    or os.getenv("GOOGLE_API_KEY")
+)
+
+if not key:
+    raise ValueError(
+        "GOOGLE_API_KEY missing"
+    )
 
 llm = ChatGoogleGenerativeAI(
     model="gemini-2.5-flash",
